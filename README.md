@@ -4,7 +4,7 @@ description: "A pipeline to automatically route, extract, and evaluate structure
 author: "Aman Usmani"
 year: "2025"
 license: "MIT"
-repository: "https://github.com/Amanusmani242/invoice_Extraction.git"
+repository: "https://github.com/Amanusmani242/invoiceExtraction.git"
 ---
 
 # 📌 Features
